@@ -1,5 +1,7 @@
 # Blind CatWISE2020 Search for Thermal Technosignatures Along the Solar Gravitational Lens Focal Lines of the 10 Nearest Stellar Systems
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25163331.svg)](https://doi.org/10.5281/zenodo.25163331)
+
 A blind, pre-registered mid-infrared technosignature search of public **CatWISE2020** (`catwise_2020`, MJD 57170.0 = J2015.405, IRSA TAP) along the **11 Solar Gravitational Lens (SGL) focal-line target cones** ($R = 450'' = 7.5'$) directly antipodal to the **10 nearest stellar systems** (`28,818` sources), controlled against **22 matched off-line cones** at $\pm 15^\circ$ ecliptic longitude and identical ecliptic latitude (`56,228` sources).
 
 ---
@@ -104,7 +106,7 @@ python3 -m sgl_search.pipeline --mode unblind --out results/unblind_rerun.json
 
 If you use this code, protocol, or analysis, please cite:
 
-- Pinho, R. (2026). *Blind CatWISE2020 Search for Thermal Technosignatures Along the Solar Gravitational Lens Focal Lines of the 10 Nearest Stellar Systems* (Version 1.0.0). Zenodo. (DOI to be added upon deposit.)
+- Pinho, R. (2026). *Blind CatWISE2020 Search for Thermal Technosignatures Along the Solar Gravitational Lens Focal Lines of the 10 Nearest Stellar Systems* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25163331 (Concept DOI: https://doi.org/10.5281/zenodo.25163330)
 
 See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
