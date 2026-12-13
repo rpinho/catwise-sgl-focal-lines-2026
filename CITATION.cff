@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+title: "Blind CatWISE2020 Search for Thermal Technosignatures Along the Solar Gravitational Lens Focal Lines of the 10 Nearest Stellar Systems"
+message: "If you use this code, protocol, or analysis, please cite it as below."
+type: software
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+repository-code: "https://github.com/rpinho/catwise-sgl-focal-lines-2026"
+version: "1.0.0"
+license: CC-BY-4.0
+date-released: "2026-12-13"
+abstract: >-
+  A blind, pre-registered mid-infrared (CatWISE2020 W1/W2) technosignature
+  search along the 11 Solar Gravitational Lens (SGL) focal-line cones
+  (R = 450 arcsec) directly antipodal to the 10 nearest stellar systems
+  (28,818 CatWISE2020 sources) compared against 22 matched off-line control
+  cones at +/-15 deg ecliptic longitude and identical ecliptic latitude
+  (56,228 sources). Validated pre-unblinding on 5,000 synthetic/null trials
+  (98.83% probe recovery at W2 <= 16.60 mag; 0 / 56,228 real off-line hits)
+  and audited to VERDICT: ACCEPT in Round 1 by an independent blind CLEAN_ROOM
+  referee. Unblinding yields 2 raw on-line hits vs 0 off-line hits
+  (exact one-sided p = 0.1148, below pre-registered p < 0.001), both
+  unambiguously falsified as Galactic-plane deblending / CatWISE2020 par_pm
+  artifacts, leaving 0 surviving SGL probe candidates. Completeness-corrected
+  95% CL upper limits constrain focal-line occupancy to <= 0.276 per focal line
+  post-vetting (<= 0.579 pre-vetting) and optimal W2 thermal emission at 800 K
+  to R_eff <= 3.19 km, L_th <= 2.96 TW at 550 AU (5.79 km, 9.79 TW at 1,000 AU),
+  subject to explicitly disclosed unWISE coadd-smearing and quadrature-parallax
+  caveats. Directed by Ricardo Pinho; pipeline implementation, statistical
+  analysis, and independent blind CLEAN_ROOM refereeing were performed with AI
+  assistance; all numbers reproduced bit-for-bit from public CatWISE2020 TAP
+  data. Not externally peer-reviewed.
+keywords:
+  - SETI
+  - technosignatures
+  - Solar Gravitational Lens
+  - CatWISE2020
+  - WISE
+  - mid-infrared
+  - interstellar probes
+  - open science
